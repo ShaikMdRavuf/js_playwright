@@ -1,7 +1,7 @@
 // @ts-check
 import { test, expect } from '@playwright/test';
 
-test('it is from test branch', async ({ page }) => {
+test('it has cobain 3 branches', async ({ page }) => {
   await page.goto('https://playwright.dev/');
 });
 
